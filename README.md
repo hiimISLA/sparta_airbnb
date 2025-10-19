@@ -90,6 +90,8 @@ R² Score: 0.7154
 
 ## 🚀 Streamlit 웹 대시보드
 
+링크: https://huggingface.co/spaces/DHDHDDHH/testml
+
 예측 모델을 실시간으로 사용할 수 있도록 Streamlit을 활용해 간단한 대시보드 형태로 구현했습니다.
 
 - 숙소 조건을 입력하면 예측 가격을 바로 확인 가능
